@@ -18,9 +18,9 @@ Here is a selection of my publications. For a full and updated list, see [Google
 - **[Neural Architecture of Familiar Person Perception: Contributions of Unimodal and Multimodal Brain Regions](https://onlinelibrary.wiley.com/doi/abs/10.1002/hbm.70488)**  
 Tianxing Zheng, **Stefania Mattioni**, Olivier Collignon, et Xiaoqing Gao.  
 <span style="color:#006970">*Human Brain Mapping*</span>.
-- **[Distinct roles of anterior cingulate and subcortical regions supporting effort evaluation versus preparation](https://osf.io/preprints/psyarxiv/discover?search=Distinct%20roles%20of%20anterior%20cingulate%20and%20subcortical%20regions%20supporting%20effort%20evaluation%20versus%20preparation)**  
+- **[Distinct roles of anterior cingulate and subcortical regions supporting effort evaluation versus preparation](https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.1417/139297/Distinct-roles-of-anterior-cingulate-and)**  
 Nanne Kukkonen, Senne Braem, Joshua Eayrs, Mengqiao Chai, **Stefania Mattioni**, Susanne Tabitha Steendam, C. Nico Boehler, Jan R. Wiersema, Wim Notebaert, Ruth Krebs.  
-<span style="color:#006970">*psyArXiv*</span>.
+<span style="color:#006970">*Imaging Neuroscience*</span>.
 
 ### 2025
 
