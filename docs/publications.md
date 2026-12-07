@@ -23,7 +23,7 @@ Nanne Kukkonen, Senne Braem, Joshua Eayrs, Mengqiao Chai, **Stefania Mattioni**,
 <span style="color:#006970">*Imaging Neuroscience*</span>.
 
 ### 2025
-- **[Representation of emotional expressions across the face and voice brain networks](https://www.biorxiv.org/content/10.64898/2025.12.22.695403v1.abstract)**  
+- <span style="color:#B56545">**[Representation of emotional expressions across the face and voice brain networks](https://www.biorxiv.org/content/10.64898/2025.12.22.695403v1.abstract)**</span>.    
 **Stefania Mattioni**,Federica Falagiarda, Rémi Gau, Mohamed Rezk, Ceren Battal, Alice Van Audenhaege, and Olivier Collignon.  
 <span style="color:#B56545">*Biorxiv*</span>.
 
