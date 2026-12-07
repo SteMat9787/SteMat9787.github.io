@@ -22,35 +22,7 @@ Tianxing Zheng, **Stefania Mattioni**, Olivier Collignon, et Xiaoqing Gao.
 Nanne Kukkonen, Senne Braem, Joshua Eayrs, Mengqiao Chai, **Stefania Mattioni**, Susanne Tabitha Steendam, C. Nico Boehler, Jan R. Wiersema, Wim Notebaert, Ruth Krebs.  
 <span style="color:#006970">*Imaging Neuroscience*</span>.
 
-Here is a selection of my publications. For a full and updated list, see [Google Scholar](https://scholar.google.com/citations?hl=fr&user=dD6BUzYAAAAJ&view_op=list_works&sortby=pubdate).
-
-<p>
-  <span style="color:#006970;">● Peer-reviewed publications</span>
-  &nbsp; | &nbsp;
-  <span style="color:#B56545;">● Preprints</span>
-</p>
-
-### 2026
-
-- **[Representation of emotional expressions across the face and voice brain networks](https://www.jneurosci.org/content/46/46/e0366262026)**  
-  **Stefania Mattioni**, Federica Falagiarda, Rémi Gau, Mohamed Rezk, Ceren Battal, Alice Van Audenhaege, and Olivier Collignon.  
-  <span style="color:#006970;"><em>Journal of Neuroscience</em></span>.
-
-- **[Where Does Sign Language Start and Vision End? Lessons from Sign Language](https://www.psyarxiv.org/preprint/x6gd7/v2)**  
-  **Stefania Mattioni**  
-  <span style="color:#B56545;"><em>PsychArxiv (under review in Biolinguistics)</em></span>.
-
-- **[Neural Architecture of Familiar Person Perception: Contributions of Unimodal and Multimodal Brain Regions](https://onlinelibrary.wiley.com/doi/abs/10.1002/hbm.70488)**  
-  Tianxing Zheng, **Stefania Mattioni**, Olivier Collignon, and Xiaoqing Gao.  
-  <span style="color:#006970;"><em>Human Brain Mapping</em></span>.
-
-- **[Distinct roles of anterior cingulate and subcortical regions supporting effort evaluation versus preparation](https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.1417/139297/Distinct-roles-of-anterior-cingulate-and)**  
-  Nanne Kukkonen, Senne Braem, Joshua Eayrs, Mengqiao Chai, **Stefania Mattioni**, Susanne Tabitha Steendam, C. Nico Boehler, Jan R. Wiersema, Wim Notebaert, Ruth Krebs.  
-  <span style="color:#006970;"><em>Imaging Neuroscience</em></span>.
-
-
 ### 2025
-
 - **[Representation of emotional expressions across the face and voice brain networks](https://www.biorxiv.org/content/10.64898/2025.12.22.695403v1.abstract)**  
 **Stefania Mattioni**,Federica Falagiarda, Rémi Gau, Mohamed Rezk, Ceren Battal, Alice Van Audenhaege, and Olivier Collignon.  
 <span style="color:#006970">*Biorxiv*</span>.
