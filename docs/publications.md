@@ -14,7 +14,7 @@ Here is a selection of my publications. For a full and updated list, see [Google
 <span style="color:#006970">*Journal of Neuroscience*</span>.
 - **[Where Does Sign Language Start and Vision End? Lessons from Sign Language]()**  
 **Stefania Mattioni**
-<span style="color:#006970">*Under review in Biolinguistics*</span>.
+<span style="color:#B56545">*Under review in Biolinguistics*</span>.
 - **[Neural Architecture of Familiar Person Perception: Contributions of Unimodal and Multimodal Brain Regions](https://onlinelibrary.wiley.com/doi/abs/10.1002/hbm.70488)**  
 Tianxing Zheng, **Stefania Mattioni**, Olivier Collignon, et Xiaoqing Gao.  
 <span style="color:#006970">*Human Brain Mapping*</span>.
