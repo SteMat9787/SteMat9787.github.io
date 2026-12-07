@@ -25,7 +25,7 @@ Nanne Kukkonen, Senne Braem, Joshua Eayrs, Mengqiao Chai, **Stefania Mattioni**,
 ### 2025
 - **[Representation of emotional expressions across the face and voice brain networks](https://www.biorxiv.org/content/10.64898/2025.12.22.695403v1.abstract)**  
 **Stefania Mattioni**,Federica Falagiarda, Rémi Gau, Mohamed Rezk, Ceren Battal, Alice Van Audenhaege, and Olivier Collignon.  
-<span style="color:#006970">*Biorxiv*</span>.
+<span style="color:#B56545">*Biorxiv*</span>.
 
 - **[Impact of a transient neonatal visual deprivation on the development of the ventral occipito-temporal cortex in humans](https://www.nature.com/articles/s41467-025-65468-7)**  
 **Stefania Mattioni**, Mohamed Rezk, Xiaoqing Gao, Junghyun Nam, Zhong-Xu Liu, Remi Gau, Valerie Goffaux, Andrea I Costantino, Hans Op de Beeck, Terri Lewis, Daphne Maurer, Olivier Collignon.  
@@ -47,7 +47,7 @@ Alice Van Audenhaege, **Stefania Mattioni**, Filippo Cerpelloni, Remi Gau, Arnau
 ### 2024
 - **[Impact of a transient neonatal visual deprivation on the development of the ventral occipito-temporal cortex in humans](https://www.biorxiv.org/content/10.1101/2024.11.30.625697v1.abstract)**  
 **Stefania Mattioni**, Mohamed Rezk, Xiaoqing Gao, Junghyun Nam, Zhong-Xu Liu, Remi Gau, Valerie Goffaux, Andrea I Costantino, Hans Op de Beeck, Terri Lewis, Daphne Maurer, Olivier Collignon.  
-<span style="color:#006970">*bioRxiv*</span>.
+<span style="color:#B56545">*bioRxiv*</span>.
 
 - **[Exploring brain representations through the lens of similarity structures](https://www.nature.com/articles/s44159-024-00335-8)**  
 **Stefania Mattioni**.  
