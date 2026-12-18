@@ -9,9 +9,9 @@ permalink: /projects/
 Research on how different types of visual deprivation (early onset, late onset) and visual re-acquisition (cataract-reversals) impacts conceptual representation and brain plasticity.
 **[Read more →](/projects/blindness/)**
 
-### (Bimodal) Bilingualism
+### Sign Language and Brain Plasticity
 <img src="/assets/images/bilingualism.png" alt="Bilingualism project" width="400"/><br/>
-Exploring how learning and using multiple languages, including sign-language, influences conceptual organisation.
+Exploring how sign language experience shapes the human mind and brain, from visual perception to linguistic and conceptual representations.
 **[Read more →](/projects/bilingualism/)**
 
 ### Neuroimaging – fMRI 

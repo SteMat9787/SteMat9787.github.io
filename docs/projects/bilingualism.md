@@ -1,10 +1,17 @@
-This is a **new line of research** in my work, where I use bilingualism — and especially **bimodal bilingualism** (spoken and signed languages) — to probe the relationship between **amodal conceptual representations** and **language-specific influences**.  
+Sign languages offer a unique opportunity to investigate how linguistic experience shapes the organisation of the human mind and brain. Unlike spoken languages, sign languages rely on the visual-manual modality, transforming visual information into a rich linguistic system.
 
-- **Amodal vs. language-related meaning.** Do concepts exist independently of language, or are they partly shaped by the linguistic system we use? This question lies at the heart of my new studies. I examine whether the structure and modality of a language influence how we perceive and categorise the world (**conceptual relativity**), while also probing for amodal, universal aspects of meaning.
-- **Sign language as a model.** Because signed and spoken languages differ radically in structure and sensory modality, bimodal bilinguals (e.g. hearing Children of Deaf Adults, CODAs) provide a unique window into how language modality interacts with conceptual organisation. 
-- **Methods.** I combine behavioural paradigms with neuroimaging (multivariate fMRI, Representational Similarity Analysis) to test whether conceptual representations remain stable across languages and modalities, or whether they are reorganised by linguistic experience.  
+In this **new line of research** I want to investigates how this distinctive form of linguistic experience shapes brain organisation, from visual perception to linguistic processing and conceptual knowledge. By studying individuals with different experiences of signed and spoken languages, I aim to understand the mechanisms through which language experience shapes human cognition.
 
-This emerging research programme aims to clarify the boundaries between **universal, amodal aspects of conceptual knowledge** and the **language-driven dimensions** of meaning, advancing our understanding of how experience shapes cognition.  
+- **Reshaping visual perception.** How does extensive experience with a visual language shape the way we perceive the world? I investigate whether sign language experience tunes visual processing to the perceptual demands of a visual-manual language, and how this adaptation extends beyond language processing itself.
+
+- **Linguistic tuning of the visual brain.** Where does visual processing end and language begin? I explore how sign language experience shapes the functional organisation of high-level visual cortex, investigating whether regions traditionally associated with visual recognition acquire sensitivity to linguistic information ([Mattioni, 2026, Psyrxiv](https://www.psyarxiv.org/preprint/x6gd7/v2); [Mattioni et al., 2026, Conference abstract](https://research.dial.uclouvain.be/entities/publication/c07314cc-2bbf-4064-9f29-ad18447222c8)).  
+
+- **Shaping conceptual knowledge.** Does the modality through which we experience language influence the way we organise knowledge about the world? By studying bimodal bilinguals — individuals who use both signed and spoken languages — I investigate the interplay between language-independent conceptual representations and language-specific influences on meaning.
+
+To address these questions, I combine behavioural experiments, eye-tracking and neuroimaging (fMRI and MEG), with a particular focus on multivariate approaches to characterise neural representations.
+
+Ultimately, this research aims to establish how linguistic experience shapes the human brain across multiple levels of processing, revealing the interplay between perception, language and conceptual knowledge.
+
 
 [← Back to Research Themes](/projects/)
 
