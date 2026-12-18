@@ -11,7 +11,7 @@ Research on how different types of visual deprivation (early onset, late onset) 
 
 ### Sign Language and Brain Plasticity
 <img src="/assets/images/bilingualism.png" alt="Bilingualism project" width="400"/><br/>
-xploring how sign language experience shapes the human mind and brain, from visual perception to linguistic and conceptual representations.
+Exploring how sign language experience shapes the human mind and brain, from visual perception to linguistic and conceptual representations.
 **[Read more →](/projects/bilingualism/)**
 
 ### Neuroimaging – fMRI 
