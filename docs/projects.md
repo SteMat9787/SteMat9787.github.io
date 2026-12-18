@@ -10,7 +10,7 @@ Research on how different types of visual deprivation (early onset, late onset) 
 **[Read more →](/projects/blindness/)**
 
 ### Sign Language and Brain Plasticity
-<img src="/assets/images/bilingualism.png" alt="Bilingualism project" width="400"/><br/>
+<img src="/assets/images/BimodalBilingualism.png" alt="Bilingualism project" width="400"/><br/>
 Exploring how sign language experience shapes the human mind and brain, from visual perception to linguistic and conceptual representations.
 **[Read more →](/projects/bilingualism/)**
 
